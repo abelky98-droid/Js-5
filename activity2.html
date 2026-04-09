@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>methods in arrays</title>
+    </head>
+    <body>
+        <h2>javascript array methods</h2>
+        <p>join() and pop()</p>
+        <p id="array1"></p>
+        <p id="ArrayAfterJoin"></p>
+        <p id="ArrayAfterPop"></p>
+        <script>
+            const fruits = ["Banana", "Orange", "Apple", "Mango"];
+            document.getElementById("array1").innerHTML = fruits;
+            document.getElementById("ArrayAfterJoin").innerHTML = fruits.join(" * ");
+            fruits.pop();
+            document.getElementById("ArrayAfterPop").innerHTML = fruits;
+        </script>
+    </body>
+</html>
